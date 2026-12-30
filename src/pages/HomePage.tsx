@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import type { AcademyStat, ApiCourse, PublicTestimonial } from '../types';
 import { DEFAULT_STATS } from '../data/content';
 import { api } from '../services/api';
+<<<<<<< HEAD
 import { PageTransition } from '../components/common/PageTransition';
 import { HeroSection } from '../components/hero/HeroSection';
 import { TechPlaygroundSection } from '../components/playground/TechPlaygroundSection';
@@ -9,6 +10,11 @@ import { AboutSection } from '../components/about/AboutSection';
 import { ScrollTrigger } from '../animations/gsapConfig';
 import { StatsSection } from '../components/about/StatsSection';
 import { ComparisonSection } from '../components/about/ComparisonSection';
+=======
+import { HeroSection } from '../components/hero/HeroSection';
+import { AboutSection } from '../components/about/AboutSection';
+import { StatsSection } from '../components/about/StatsSection';
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 import { CoursesSection } from '../components/courses/CoursesSection';
 import { InternshipSection } from '../components/internships/InternshipSection';
 import { ProjectsSection } from '../components/projects/ProjectsSection';
@@ -17,7 +23,10 @@ import { TestimonialsSection } from '../components/testimonials/TestimonialsSect
 import { PlacementsWhySection } from '../components/placements/PlacementsWhySection';
 import { FaqSection } from '../components/faq/FaqSection';
 import { ContactSection } from '../components/contact/ContactSection';
+<<<<<<< HEAD
 import { MosaicCounterSection } from '../components/about/MosaicCounterSection';
+=======
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 import { Footer } from '../components/footer/Footer';
 
 interface HomePageProps {
@@ -47,6 +56,7 @@ export function HomePage({ ready }: HomePageProps) {
         setTestimonials(testRes.value);
       }
     });
+<<<<<<< HEAD
     const timer = window.setTimeout(() => {
       ScrollTrigger.refresh();
     }, 350);
@@ -54,10 +64,15 @@ export function HomePage({ ready }: HomePageProps) {
     return () => {
       mounted = false;
       window.clearTimeout(timer);
+=======
+    return () => {
+      mounted = false;
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     };
   }, []);
 
   return (
+<<<<<<< HEAD
     <PageTransition>
       <main>
         <HeroSection ready={ready} />
@@ -77,5 +92,21 @@ export function HomePage({ ready }: HomePageProps) {
         <Footer />
       </main>
     </PageTransition>
+=======
+    <main>
+      <HeroSection ready={ready} />
+      <AboutSection />
+      <StatsSection stats={stats} />
+      <CoursesSection apiCourses={apiCourses} />
+      <InternshipSection />
+      <ProjectsSection />
+      <LearningSection />
+      <TestimonialsSection testimonials={testimonials} />
+      <PlacementsWhySection />
+      <FaqSection />
+      <ContactSection />
+      <Footer />
+    </main>
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   );
 }

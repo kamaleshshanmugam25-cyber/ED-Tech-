@@ -25,7 +25,11 @@ interface VisualPlateProps {
   eager?: boolean;
 }
 
+<<<<<<< HEAD
 export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environment', className = '', snippet, eager = false }: VisualPlateProps) {
+=======
+export function VisualPlate({ variant, alt = 'VDRAT Academy learning environment', className = '', snippet, eager = false }: VisualPlateProps) {
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   if (variant === 'photo-hero') {
     return (
       <img
@@ -62,6 +66,7 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
 
   if (variant === 'plate-data' || variant === 'plate-ml') {
     return (
+<<<<<<< HEAD
       <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#111317] p-6 text-white ${className}`}>
         <div className="hairline-grid-dark pointer-events-none absolute inset-0" />
         <div className="relative flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
@@ -80,6 +85,27 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
         <div className="relative mt-4 flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[10px] text-zinc-400">
           <span>baseline → tuned pipeline</span>
           <span className="text-white">ROC / F1 Track</span>
+=======
+      <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-charcoal p-6 text-ivory ${className}`}>
+        <div className="hairline-grid-dark pointer-events-none absolute inset-0 opacity-60" />
+        <div className="relative flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.18em] text-mutedDark">
+          <span>Model Evaluation</span>
+          <span className="text-cobalt">validation_split=0.2</span>
+        </div>
+        <div className="relative mt-auto grid grid-cols-12 items-end gap-1.5 pt-8">
+          {[36, 48, 42, 61, 58, 72, 69, 81, 78, 88, 84, 94].map((h, i) => (
+            <div key={i} className="flex flex-col items-center gap-1.5">
+              <div
+                className={`w-full rounded-t-[2px] ${i >= 9 ? 'bg-cobalt' : i === 7 ? 'bg-vermilion' : 'bg-ivory/20'}`}
+                style={{ height: `${h}px` }}
+              />
+            </div>
+          ))}
+        </div>
+        <div className="relative mt-4 flex items-center justify-between border-t border-slateLine pt-3 font-mono text-[10px] text-mutedDark">
+          <span>baseline → tuned pipeline</span>
+          <span className="text-ivory">ROC / F1 Track</span>
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
         </div>
       </div>
     );
@@ -87,6 +113,7 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
 
   if (variant === 'plate-frontend' || variant === 'plate-web') {
     return (
+<<<<<<< HEAD
       <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#F8FAFC] p-6 text-[#171717] ${className}`}>
         <div className="flex items-center justify-between">
           <div className="flex gap-1.5">
@@ -119,6 +146,40 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
         <div className="flex items-center justify-between border-t border-[#E5E7EB] pt-3 font-mono text-[10px] text-[#52525B]">
           <span>360px → 1440px+</span>
           <span className="font-medium text-[#171717]">Accessible DOM</span>
+=======
+      <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#10141B] p-6 text-ivory ${className}`}>
+        <div className="flex items-center justify-between">
+          <div className="flex gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-vermilion/80" />
+            <span className="h-2.5 w-2.5 rounded-full bg-ivory/25" />
+            <span className="h-2.5 w-2.5 rounded-full bg-cobalt/80" />
+          </div>
+          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-mutedDark">UI Grid / 12-Col</span>
+        </div>
+        <div className="my-auto space-y-3 py-6">
+          <div className="h-2.5 w-24 rounded-full bg-cobalt" />
+          <div className="font-display text-2xl font-semibold tracking-tight text-ivory">
+            Fluid System.
+          </div>
+          <div className="grid grid-cols-3 gap-2 pt-2">
+            <div className="h-14 rounded-sm border border-slateLine bg-graphite/80 p-2">
+              <div className="h-1.5 w-8 rounded bg-ivory/40" />
+              <div className="mt-2 h-1 w-12 rounded bg-ivory/20" />
+            </div>
+            <div className="h-14 rounded-sm border border-cobalt/50 bg-cobalt/15 p-2">
+              <div className="h-1.5 w-10 rounded bg-cobalt" />
+              <div className="mt-2 h-1 w-12 rounded bg-ivory/30" />
+            </div>
+            <div className="h-14 rounded-sm border border-slateLine bg-graphite/80 p-2">
+              <div className="h-1.5 w-6 rounded bg-vermilion" />
+              <div className="mt-2 h-1 w-10 rounded bg-ivory/20" />
+            </div>
+          </div>
+        </div>
+        <div className="flex items-center justify-between border-t border-slateLine pt-3 font-mono text-[10px] text-mutedDark">
+          <span>360px → 1440px+</span>
+          <span className="text-ivory">Accessible DOM</span>
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
         </div>
       </div>
     );
@@ -126,6 +187,7 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
 
   if (variant === 'plate-summary') {
     return (
+<<<<<<< HEAD
       <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#F8FAFC] p-8 text-[#171717] ${className}`}>
         <div className="hairline-grid-light pointer-events-none absolute inset-0" />
         <div className="relative flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.16em] text-[#52525B]">
@@ -142,11 +204,33 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
         </div>
         <div className="relative font-mono text-[10px] uppercase tracking-[0.14em] text-[#52525B]">
           Ed-Tech Academy · Portfolio Standard
+=======
+      <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-sand p-8 text-ink ${className}`}>
+        <div className="hairline-grid-light pointer-events-none absolute inset-0" />
+        <div className="relative flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-mutedLight">
+          <span>Capstone Verification</span>
+          <span className="text-vermilion">Stage 05</span>
+        </div>
+        <div className="relative space-y-4">
+          {['Repository & Architecture Docs', 'Live Project Walkthrough', 'Mentor Evaluation Notes', 'Internship Completion Record'].map((item, i) => (
+            <div key={item} className="flex items-center justify-between border-b border-stoneLine pb-3">
+              <span className="font-display text-lg font-medium">{item}</span>
+              <span className="font-mono text-xs text-cobalt">0{i + 1}</span>
+            </div>
+          ))}
+        </div>
+        <div className="relative font-mono text-[10px] uppercase tracking-[0.16em] text-mutedLight">
+          VDRAT Academy · Portfolio Standard
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
         </div>
       </div>
     );
   }
 
+<<<<<<< HEAD
+=======
+  // Default: plate-python / plate-backend / plate-code / plate-py / plate-fullstack
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   const lines =
     snippet && snippet.length > 0
       ? snippet
@@ -165,6 +249,7 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
         ];
 
   return (
+<<<<<<< HEAD
     <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#111317] p-6 text-white ${className}`}>
       <div className="hairline-grid-dark pointer-events-none absolute inset-0" />
       <div className="relative flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
@@ -185,6 +270,28 @@ export function VisualPlate({ variant, alt = 'Ed-Tech Academy learning environme
       <div className="relative flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[10px] text-zinc-400">
         <span>Modular · Typed · Tested</span>
         <span className="text-white">Ed-Tech Lab</span>
+=======
+    <div className={`relative flex h-full w-full flex-col justify-between overflow-hidden bg-[#0E1116] p-6 text-ivory ${className}`}>
+      <div className="hairline-grid-dark pointer-events-none absolute inset-0 opacity-50" />
+      <div className="relative flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.18em] text-mutedDark">
+        <span>{variant === 'plate-backend' ? 'API Trace' : 'Source Lab'}</span>
+        <span className="inline-flex items-center gap-1.5 text-vermilion">
+          <span className="h-1.5 w-1.5 rounded-full bg-vermilion" />
+          live blueprint
+        </span>
+      </div>
+      <div className="relative my-auto rounded-sm border border-slateLine bg-obsidian/90 p-4 font-mono text-[11px] leading-relaxed text-ivory/90 sm:text-xs">
+        {lines.map((line, i) => (
+          <div key={i} className="flex gap-3 whitespace-pre-wrap break-all">
+            <span className="select-none text-mutedDark/60">{String(i + 1).padStart(2, '0')}</span>
+            <span className={i === lines.length - 1 ? 'text-cobalt' : 'text-ivory/85'}>{line}</span>
+          </div>
+        ))}
+      </div>
+      <div className="relative flex items-center justify-between border-t border-slateLine pt-3 font-mono text-[10px] text-mutedDark">
+        <span>Modular · Typed · Tested</span>
+        <span className="text-ivory">VDRAT Lab</span>
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
       </div>
     </div>
   );

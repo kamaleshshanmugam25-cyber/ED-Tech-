@@ -4,6 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
+<<<<<<< HEAD
         // White-First Editorial System
         surface: '#FFFFFF',
         surfaceAlt: '#F8FAFC',
@@ -32,6 +33,21 @@ export default {
         vermilion: '#2563EB',
         mutedDark: '#52525B',
         mutedLight: '#52525B',
+=======
+        obsidian: '#0B0D10',
+        charcoal: '#12161C',
+        graphite: '#1B2028',
+        slateLine: '#272E3A',
+        ivory: '#F5F3EE',
+        sand: '#ECE8DF',
+        stoneLine: '#D4CEC2',
+        cobalt: '#1D5BFF',
+        cobaltHover: '#1447CC',
+        vermilion: '#FF5A1F',
+        ink: '#0F1216',
+        mutedDark: '#9CA3AF',
+        mutedLight: '#525965',
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
       },
       fontFamily: {
         display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
@@ -42,10 +58,13 @@ export default {
       transitionTimingFunction: {
         editorial: 'cubic-bezier(0.22, 1, 0.36, 1)',
       },
+<<<<<<< HEAD
       boxShadow: {
         soft: '0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.08)',
         card: '0 1px 3px rgba(15, 23, 42, 0.05), 0 12px 32px -16px rgba(15, 23, 42, 0.1)',
       },
+=======
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     },
   },
   plugins: [],

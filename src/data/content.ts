@@ -238,9 +238,15 @@ export const COURSES_CONTENT: CourseContent[] = [
 ];
 
 export const DEFAULT_STATS: AcademyStat[] = [
+<<<<<<< HEAD
   { key: 'students_trained', label: 'Students Trained', value: 1000, suffix: '+', is_placeholder: false, note: 'Learners mentored across cohorts' },
   { key: 'projects_completed', label: 'Projects Completed', value: 30, suffix: '+', is_placeholder: false, note: 'Hands-on technical builds delivered' },
   { key: 'internship_participants', label: 'Internship Participants', value: 1500, suffix: '+', is_placeholder: false, note: 'Learners across internship tracks' },
+=======
+  { key: 'students_trained', label: 'Students Trained', value: 0, suffix: '+', is_placeholder: true, note: 'Editable via Admin Dashboard' },
+  { key: 'projects_completed', label: 'Projects Completed', value: 0, suffix: '+', is_placeholder: true, note: 'Editable via Admin Dashboard' },
+  { key: 'internship_participants', label: 'Internship Participants', value: 0, suffix: '+', is_placeholder: true, note: 'Editable via Admin Dashboard' },
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   { key: 'courses_offered', label: 'Core Programs', value: 8, suffix: '', is_placeholder: false, note: 'Active technical curriculum tracks' },
 ];
 
@@ -421,7 +427,11 @@ export const LEARNING_STAGES = [
 export const FAQ_ITEMS = [
   {
     category: 'Courses',
+<<<<<<< HEAD
     question: 'Do I need prior coding experience to join Ed-Tech Academy?',
+=======
+    question: 'Do I need prior coding experience to join VDRAT Academy?',
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     answer:
       'Foundation programs like Python Programming, Frontend Development, Data Science, and Full-Stack Web Development are structured to take beginners through core logic step by step. Advanced tracks such as Deep Learning and Artificial Intelligence recommend basic Python familiarity.',
   },
@@ -447,13 +457,21 @@ export const FAQ_ITEMS = [
     category: 'Projects',
     question: 'Will I build real projects instead of just watching lectures?',
     answer:
+<<<<<<< HEAD
       'Yes. Practical execution is central to Ed-Tech Academy. Every track culminates in working code, structured documentation, and a project you can run locally or deploy to demonstrate your engineering process.',
+=======
+      'Yes. Practical execution is central to VDRAT Academy. Every track culminates in working code, structured documentation, and a project you can run locally or deploy to demonstrate your engineering process.',
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   },
   {
     category: 'Certificates',
     question: 'Do participants receive certificates upon completion?',
     answer:
+<<<<<<< HEAD
       'Participants who complete required assignments, project reviews, and final evaluations receive a verified course or internship completion certificate from Ed-Tech Academy.',
+=======
+      'Participants who complete required assignments, project reviews, and final evaluations receive a verified course or internship completion certificate from VDRAT Academy.',
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   },
   {
     category: 'Enrolment',

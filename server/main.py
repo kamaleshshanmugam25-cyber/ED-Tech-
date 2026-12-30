@@ -108,9 +108,15 @@ SEED_COURSES = [
 ]
 
 SEED_STATS = [
+<<<<<<< HEAD
     ("students_trained", "Students Trained", 1000, "+", 0, "Learners mentored across cohorts"),
     ("projects_completed", "Projects Completed", 30, "+", 0, "Hands-on technical builds delivered"),
     ("internship_participants", "Internship Participants", 1500, "+", 0, "Learners across internship tracks"),
+=======
+    ("students_trained", "Students Trained", 0, "+", 1, "Update with official enrolment records via Admin"),
+    ("projects_completed", "Projects Completed", 0, "+", 1, "Update with verified project count via Admin"),
+    ("internship_participants", "Internship Participants", 0, "+", 1, "Update with verified cohort records via Admin"),
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     ("courses_offered", "Core Programs", 8, "", 0, "Active technical curriculum tracks"),
 ]
 

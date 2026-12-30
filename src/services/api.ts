@@ -8,7 +8,11 @@ import type {
   PublicTestimonial,
 } from '../types';
 
+<<<<<<< HEAD
 const TOKEN_KEY = 'Ed-Tech_admin_token';
+=======
+const TOKEN_KEY = 'vdrat_admin_token';
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 
 export function getStoredToken(): string | null {
   try {
@@ -122,7 +126,11 @@ export const api = {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
+<<<<<<< HEAD
     a.download = 'Ed-Tech-student-feedback.csv';
+=======
+    a.download = 'vdrat-student-feedback.csv';
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     document.body.appendChild(a);
     a.click();
     a.remove();

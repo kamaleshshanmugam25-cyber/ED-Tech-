@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+<<<<<<< HEAD
     --bg-primary: #ffffff;
     --bg-secondary: #f8fafc;
     --text-heading: #171717;
@@ -16,19 +17,38 @@
   html {
     background-color: var(--bg-primary);
     color: var(--text-heading);
+=======
+    --bg-obsidian: #0b0d10;
+    --bg-charcoal: #12161c;
+    --bg-ivory: #f5f3ee;
+    --accent-cobalt: #1d5bff;
+    --accent-vermilion: #ff5a1f;
+  }
+
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--bg-ivory);
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     font-family: 'Inter', system-ui, sans-serif;
     scroll-behavior: auto;
     overflow-x: clip;
   }
 
   body {
+<<<<<<< HEAD
     background-color: var(--bg-primary);
     color: var(--text-heading);
+=======
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
+<<<<<<< HEAD
+=======
+  /* Ensure Lenis works cleanly */
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   html.lenis,
   html.lenis body {
     height: auto;
@@ -47,7 +67,11 @@
   }
 
   *:focus-visible {
+<<<<<<< HEAD
     outline: 2px solid var(--accent-blue);
+=======
+    outline: 2px solid var(--accent-cobalt);
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     outline-offset: 2px;
   }
 }
@@ -58,6 +82,7 @@
   }
 
   .eyebrow {
+<<<<<<< HEAD
     @apply inline-flex items-center gap-2 font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-accent;
   }
 
@@ -71,6 +96,13 @@
 
   .eyebrow-pill {
     @apply inline-flex items-center gap-2 rounded-full border border-blue-100 bg-accentSoft px-3.5 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-accent;
+=======
+    @apply inline-flex items-center gap-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em];
+  }
+
+  .eyebrow-dot {
+    @apply h-1.5 w-1.5 rounded-full bg-vermilion;
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   }
 
   .link-underline {
@@ -84,11 +116,19 @@
     left: 0;
     bottom: -2px;
     width: 100%;
+<<<<<<< HEAD
     height: 1.5px;
     background-color: #2563eb;
     transform: scaleX(0);
     transform-origin: right center;
     transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+=======
+    height: 1px;
+    background-color: currentColor;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   }
 
   .link-underline:hover::after,
@@ -101,8 +141,13 @@
     display: inline-block;
     overflow: hidden;
     vertical-align: bottom;
+<<<<<<< HEAD
     padding-bottom: 0.08em;
     margin-bottom: -0.08em;
+=======
+    padding-bottom: 0.06em;
+    margin-bottom: -0.06em;
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   }
 
   .mask-char {
@@ -110,12 +155,19 @@
     will-change: transform, opacity;
   }
 
+<<<<<<< HEAD
   /* Subtle editorial hairline grids */
   .hairline-grid-light {
     background-image:
       linear-gradient(to right, rgba(23, 23, 23, 0.032) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(23, 23, 23, 0.032) 1px, transparent 1px);
     background-size: 72px 72px;
+=======
+  /* Subtle editorial grain overlay — low opacity, GPU-friendly */
+  .grain-overlay {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0);
+    background-size: 24px 24px;
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   }
 
   .hairline-grid-dark {
@@ -125,6 +177,7 @@
     background-size: 72px 72px;
   }
 
+<<<<<<< HEAD
   /* Clean subtle hover highlight (no neon glow) */
   .spotlight-card {
     position: relative;
@@ -150,10 +203,21 @@
     opacity: 1;
   }
 
+=======
+  .hairline-grid-light {
+    background-image:
+      linear-gradient(to right, rgba(15, 18, 22, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 18, 22, 0.045) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+
+  /* Minimum 44px touch targets */
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   .touch-target {
     min-height: 44px;
     min-width: 44px;
   }
+<<<<<<< HEAD
 
   /* Floating translucent silver-white capsule navbar (glassmorphism + soft neumorphic bevel) */
   .vdrat-capsule {
@@ -208,6 +272,12 @@
 }
 
 @keyframes vdrat-marquee-left {
+=======
+}
+
+/* Marquee animation for partner readiness band */
+@keyframes vdrat-marquee {
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
   from {
     transform: translateX(0);
   }
@@ -216,6 +286,7 @@
   }
 }
 
+<<<<<<< HEAD
 @keyframes vdrat-marquee-right {
   from {
     transform: translateX(-50%);
@@ -256,6 +327,21 @@
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,
   .animate-marquee-reverse {
+=======
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: vdrat-marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
     animation: none;
   }
   *,
@@ -268,6 +354,10 @@
   }
 }
 
+<<<<<<< HEAD
+=======
+/* Custom cursor hiding only on fine pointer desktop */
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 @media (hover: hover) and (pointer: fine) and (min-width: 1024px) {
   body.has-custom-cursor {
     cursor: none;
@@ -282,6 +372,10 @@
   }
 }
 
+<<<<<<< HEAD
+=======
+/* Hide scrollbars cleanly for horizontal swipe carousels on mobile */
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
+<<<<<<< HEAD
 import { Play } from 'lucide-react';
+=======
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
 import { isDesktopPointer, prefersReducedMotion } from '../../animations/gsapConfig';
 
 export function CustomCursor() {
@@ -81,7 +84,11 @@ export function CustomCursor() {
       <div
         ref={dotRef}
         aria-hidden="true"
+<<<<<<< HEAD
         className={`pointer-events-none fixed left-0 top-0 z-[9999] h-2 w-2 rounded-full bg-accent transition-opacity duration-200 ${
+=======
+        className={`pointer-events-none fixed left-0 top-0 z-[9999] h-2 w-2 rounded-full bg-vermilion transition-opacity duration-200 ${
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
           label ? 'opacity-0' : 'opacity-100'
         }`}
       />
@@ -89,6 +96,7 @@ export function CustomCursor() {
         ref={ringRef}
         aria-hidden="true"
         className={`pointer-events-none fixed left-0 top-0 z-[9998] flex items-center justify-center rounded-full border transition-[width,height,background-color,border-color] duration-300 ease-editorial ${
+<<<<<<< HEAD
           label === 'PLAY'
             ? 'h-24 w-24 border-accent bg-accent text-white shadow-[0_14px_34px_-10px_rgba(37,99,235,0.55)]'
             : label
@@ -110,6 +118,20 @@ export function CustomCursor() {
             {label}
           </span>
         ) : null}
+=======
+          label
+            ? 'h-20 w-20 border-cobalt bg-cobalt text-white'
+            : hovering
+            ? 'h-12 w-12 border-ivory/70 bg-ivory/10'
+            : 'h-8 w-8 border-ivory/40 bg-transparent'
+        }`}
+      >
+        {label && (
+          <span className="font-mono text-[10px] font-medium uppercase tracking-[0.14em]">
+            {label}
+          </span>
+        )}
+>>>>>>> 7aa4e8d87dcf225623e7927cefad9eb02c12fc69
       </div>
     </>
   );
